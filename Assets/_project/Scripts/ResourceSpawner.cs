@@ -10,11 +10,13 @@ public class ResourceSpawner : MonoBehaviour
     [SerializeField] int _maxResourcesCount;
     [SerializeField] Resource[] _resourcesPrefabs;
     [SerializeField] Transform _maxPosition;
+    [SerializeField] private ResourceSearcher _resourceSearcher;
     
     private void Awake()
     {
         _resources = new List<Resource>();
         SpawnResourses();
+        _resourceSearcher.SetResource(Resources);
     }
 
     private void SpawnResourses()

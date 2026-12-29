@@ -8,10 +8,8 @@ public class ResourceSearcher : MonoBehaviour
     
     private List<Resource> _resourcesInWorld;
 
-    private void Awake()
-    {
-        _resourcesInWorld = new List<Resource>(_spawner.Resources);
-    }
+    public void SetResource(Resource[] resources) =>
+        _resourcesInWorld = new(resources);
 
     public Resource PopNearestResource(Vector3 position)
     {

@@ -495,6 +495,7 @@ MonoBehaviour:
   _resourcesPrefabs:
   - {fileID: 1616607601704280987, guid: 5ef8e1912463bdb4b976102dc6a4d718, type: 3}
   _maxPosition: {fileID: 1933560138}
+  _resourceSearcher: {fileID: 2081315684}
 --- !u!4 &459019223
 Transform:
   m_ObjectHideFlags: 0
@@ -1151,7 +1152,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: ' '
+  m_text: 0
   m_TextDirection: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
